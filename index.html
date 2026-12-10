@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jameson Kiezik · 2027 Coast Plan</title>
+  <meta name="description" content="2027 BC coast seasonal job dashboard for Jameson Kiezik">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Coast 2027 dashboard home">
+        <span class="brand-mark">J<span>K</span></span>
+        <span class="brand-name">COAST 2027</span>
+      </a>
+
+      <nav class="nav" aria-label="Dashboard sections">
+        <button class="nav-item active" data-view="overview" type="button">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 13h6V4H4v9Zm0 7h6v-4H4v4Zm10 0h6v-9h-6v9Zm0-16v4h6V4h-6Z"/></svg>
+          Overview
+        </button>
+        <button class="nav-item" data-view="jobs" type="button">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2h4a2 2 0 0 1 2 2v9H3V9a2 2 0 0 1 2-2h4Zm2-2v2h2V5h-2Z"/></svg>
+          Job leads
+          <span class="nav-count" id="job-count">12</span>
+        </button>
+        <button class="nav-item" data-view="certs" type="button">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 3 7v5c0 5.1 3.8 8.8 9 10 5.2-1.2 9-4.9 9-10V7l-9-4Zm-1 13-4-4 1.4-1.4 2.6 2.6 5.6-5.6L18 9l-7 7Z"/></svg>
+          Certifications
+        </button>
+        <button class="nav-item" data-view="timeline" type="button">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 2h2v3h6V2h2v3h3v15H4V5h3V2Zm11 8H6v8h12v-8ZM6 7v1h12V7H6Z"/></svg>
+          Timeline
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="availability">
+          <span class="status-dot"></span>
+          <div>
+            <strong>Available</strong>
+            <small>April – October</small>
+          </div>
+        </div>
+        <div class="profile">
+          <div class="avatar">JK</div>
+          <div>
+            <strong>Jameson Kiezik</strong>
+            <small>Edmonton → BC coast</small>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <button class="menu-button" id="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6Zm0 5h18v2H3v-2Zm0 5h18v2H3v-2Z"/></svg>
+        </button>
+        <div>
+          <p class="eyebrow">2027 SEASON</p>
+          <h1 id="page-title">Good morning, Jameson</h1>
+        </div>
+        <div class="top-actions">
+          <span class="date" id="today-date"></span>
+          <a class="icon-button" href="mailto:jamesonkiezik11@gmail.com" aria-label="Email Jameson">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12h20V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg>
+          </a>
+        </div>
+      </header>
+
+      <section class="view active" id="overview-view">
+        <div class="hero-grid">
+          <article class="readiness-card">
+            <div class="card-head">
+              <div>
+                <p class="eyebrow">SEASON READINESS</p>
+                <h2>Ready for the coast</h2>
+              </div>
+              <span class="pill green">On track</span>
+            </div>
+            <div class="readiness-body">
+              <div class="progress-ring" style="--progress: 78">
+                <div><strong>78%</strong><span>ready</span></div>
+              </div>
+              <div class="readiness-details">
+                <div class="ready-row">
+                  <span class="check">✓</span>
+                  <div><strong>2 core certifications held</strong><small>SDV-BS · PCOC</small></div>
+                </div>
+                <div class="ready-row">
+                  <span class="booked">→</span>
+                  <div><strong>1 course booked</strong><small>SVOP · February 2027</small></div>
+                </div>
+                <div class="ready-row">
+                  <span class="next">•</span>
+                  <div><strong>3 credentials to complete</strong><small>ROC-MC · WFA · Marine First Aid</small></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="target-card">
+            <div class="card-head">
+              <div>
+                <p class="eyebrow">TARGET ROLE · PRIMARY AREA</p>
+                <h2>Tofino deckhand / dockhand</h2>
+              </div>
+              <span class="match">Strong fit</span>
+            </div>
+            <div class="fit-list">
+              <div><span>3</span><p>summers in a mechanical shop</p></div>
+              <div><span>15</span><p>years in competitive sport</p></div>
+              <div><span>5</span><p>hands-on skill areas</p></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">PRIORITY 1 · TOFINO</p>
+            <h2>Tofino jobs worth tracking</h2>
+          </div>
+          <button class="text-button" type="button" data-go="jobs">View all leads <span>→</span></button>
+        </div>
+
+        <div class="job-grid" id="featured-jobs"></div>
+
+        <div class="lower-grid">
+          <article class="timeline-card">
+            <div class="card-head">
+              <div>
+                <p class="eyebrow">NEXT 90 DAYS</p>
+                <h2>Season plan</h2>
+              </div>
+            </div>
+            <div class="mini-timeline" id="mini-timeline"></div>
+          </article>
+
+          <article class="skills-card">
+            <div class="card-head">
+              <div>
+                <p class="eyebrow">BEST MATCHES</p>
+                <h2>Skills to lead with</h2>
+              </div>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-row"><div><span>Safety & equipment</span><strong>Excellent</strong></div><div class="bar"><i style="width:94%"></i></div></div>
+              <div class="skill-row"><div><span>Customer service</span><strong>Excellent</strong></div><div class="bar"><i style="width:90%"></i></div></div>
+              <div class="skill-row"><div><span>Mechanical work</span><strong>Strong</strong></div><div class="bar"><i style="width:82%"></i></div></div>
+              <div class="skill-row"><div><span>Team & coaching</span><strong>Strong</strong></div><div class="bar"><i style="width:88%"></i></div></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="view" id="jobs-view">
+        <div class="job-toolbar">
+          <div class="search-box">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10.5 4a6.5 6.5 0 1 0 4.1 11.55L19.7 20l1.3-1.3-5.1-4.15A6.5 6.5 0 0 0 10.5 4Zm0 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Z"/></svg>
+            <input id="job-search" type="search" placeholder="Search role or location">
+          </div>
+          <div class="filters" aria-label="Job filters">
+            <button class="filter active" type="button" data-filter="all">All leads</button>
+            <button class="filter" type="button" data-filter="marine">Marine</button>
+            <button class="filter" type="button" data-filter="tourism">Tourism</button>
+            <button class="filter" type="button" data-filter="mechanical">Mechanical</button>
+          </div>
+        </div>
+        <div class="job-list" id="job-list"></div>
+      </section>
+
+      <section class="view" id="certs-view">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">CREDENTIALS</p>
+            <h2>Certification tracker</h2>
+          </div>
+        </div>
+        <div class="cert-grid" id="cert-grid"></div>
+      </section>
+
+      <section class="view" id="timeline-view">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">2026–2027</p>
+            <h2>Application timeline</h2>
+          </div>
+        </div>
+        <div class="full-timeline" id="full-timeline"></div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
